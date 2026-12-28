@@ -1,0 +1,22 @@
+{
+  "private": true,
+  "name": "hyprland-bot",
+  "version": "0.0.0",
+  "license": "BSD-3-Clause",
+  "type": "module",
+  "scripts": {
+    "deploy": "devvit upload",
+    "dev": "devvit playtest",
+    "login": "devvit login",
+    "launch": "devvit publish",
+    "test": "node --experimental-strip-types --test \"test/*.test.ts\"",
+    "type-check": "tsc -p ."
+  },
+  "dependencies": {
+    "@devvit/public-api": "0.15.4"
+  },
+  "devDependencies": {
+    "devvit": "0.15.4",
+    "typescript": "5.8.3"
+  }
+}
